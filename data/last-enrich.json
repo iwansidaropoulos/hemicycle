@@ -1,14 +1,14 @@
 {
-  "startedAt": "2026-11-30T16:40:18.208Z",
-  "finishedAt": "2026-11-30T16:40:20.132Z",
-  "durationMs": 1924,
+  "startedAt": "2026-12-03T04:41:48.117Z",
+  "finishedAt": "2026-12-03T04:42:49.617Z",
+  "durationMs": 61500,
   "models": {
     "tagging": "gemini-2.5-flash-lite",
     "writing": "gemini-2.5-flash"
   },
   "counts": {
-    "dossiersTagged": 0,
-    "themesAdded": 0,
-    "scrutinsExplained": 0
+    "dossiersTagged": 10,
+    "themesAdded": 26,
+    "scrutinsExplained": 6
   }
 }
