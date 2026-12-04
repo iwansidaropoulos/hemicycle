@@ -1,17 +1,17 @@
 {
-  "startedAt": "2026-12-03T04:41:24.168Z",
-  "finishedAt": "2026-12-03T04:41:47.510Z",
-  "durationMs": 23342,
+  "startedAt": "2026-12-04T05:46:59.040Z",
+  "finishedAt": "2026-12-04T05:47:11.381Z",
+  "durationMs": 12341,
   "counts": {
     "groups": 12,
     "deputies": 574,
-    "dossiers": 3286,
-    "sessionsNew": 4,
-    "scrutinsTotalAvailable": 10285,
-    "scrutinsInDbBefore": 10215,
-    "scrutinsInserted": 70,
-    "groupResultsInserted": 840,
-    "votesInserted": 10232
+    "dossiers": 3287,
+    "sessionsNew": 3,
+    "scrutinsTotalAvailable": 10348,
+    "scrutinsInDbBefore": 10285,
+    "scrutinsInserted": 63,
+    "groupResultsInserted": 756,
+    "votesInserted": 6535
   },
   "datasets": {
     "scrutins": "https://data.assemblee-nationale.fr/static/openData/repository/17/loi/scrutins/Scrutins.json.zip",
